@@ -79,34 +79,7 @@ I like turning “what if?” into something people can use. I build across the 
 
 Lately, my curiosity has been taking me toward **distributed systems, computer vision, AI agents, and machine learning**.
 
-### Selected work
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <p><strong>🌐 Grove</strong></p>
-      <p>Connecting pantry and Census data to uncover gaps in food assistance.</p>
-      <p><sub>🏆 2nd place · Morgan Stanley Code to Give</sub></p>
-    </td>
-    <td width="50%" valign="top">
-      <p><strong>⚡ Task-Gated Unlock</strong></p>
-      <p>Connecting task completion to app access for more intentional focus on macOS.</p>
-      <p><sub>Electron · React · FastAPI</sub></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <p><strong>🛠️ Test Case Aggregation</strong></p>
-      <p>Turning messy SharePoint exports into organized test case data at T-Mobile.</p>
-      <p><sub>Next.js · Python · PostgreSQL</sub></p>
-    </td>
-    <td width="50%" valign="top">
-      <p><strong>🧠 NLP Research</strong></p>
-      <p>Testing whether sign-related language patterns transfer between horoscope publishers.</p>
-      <p><sub>Machine learning · Rutgers Honors Project</sub></p>
-    </td>
-  </tr>
-</table>
 
 <a href="https://hardhik.dev/">Explore more of my work ↗</a>
 

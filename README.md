@@ -130,14 +130,6 @@ Lately, my curiosity has been taking me toward **distributed systems, computer v
     <img height="36" src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,git,docker,aws&amp;theme=dark" alt="PostgreSQL, MySQL, MongoDB, Git, Docker, AWS" />
   </p>
 
-  <h3>One contribution at a time</h3>
-
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hatchakala/hatchakala/output/github-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/hatchakala/hatchakala/output/github-snake.svg" />
-    <img width="100%" alt="An animated snake tracing my GitHub contribution calendar." src="https://raw.githubusercontent.com/hatchakala/hatchakala/output/github-snake.svg" />
-  </picture>
-
   <p>
     <b>Open to collaborations, projects, and exciting opportunities! Let's connect.</b><br/>
      <a href="mailto:ha636@scarletmail.rutgers.edu"></a>

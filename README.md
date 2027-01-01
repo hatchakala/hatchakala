@@ -58,7 +58,7 @@ Lately, my curiosity has been taking me toward **distributed systems, computer v
 </div> -->
 
 
-<div align="center">
+<!-- <div align="center">
   <img src="./header.svg" width="100%" alt="Hardhik Atchakala — software engineering and applied AI" />
   <br/>
   <p>
@@ -110,6 +110,48 @@ My current interests include **computer vision, machine learning, and distribute
   <b>Let’s connect</b><br/>
   <a href="mailto:ha636@scarletmail.rutgers.edu">Email</a> ·
   <a href="https://www.linkedin.com/in/atchakalahardhik/">LinkedIn</a>
+</div> -->
+
+
+<div align="center">
+  <img src="./header.gif" width="100%" alt="Welcome to my corner of GitHub — Hardhik Atchakala" />
+  <br/>
+  <p>
+    <b>Rutgers University–New Brunswick Honors College</b><br/>
+    B.S. Computer Science &amp; B.A. Data Science · Statistics Track
+  </p>
+  <p>
+    <a href="https://hardhik.dev/"><img src="./assets/portfolio.svg" alt="Portfolio" /></a>
+    <a href="https://www.linkedin.com/in/atchakalahardhik/"><img src="./assets/linkedin.svg" alt="LinkedIn" /></a>
+    <a href="mailto:ha636@scarletmail.rutgers.edu"><img src="./assets/email.svg" alt="Email" /></a>
+  </p>
+</div>About me
+I’m Hardhik, a Computer Science and Data Science student at Rutgers University. I enjoy building applications that connect thoughtful interfaces, backend services, and data.
+
+My current interests include computer vision, machine learning, and distributed systems. I’m looking for software engineering and machine learning internship opportunities where I can contribute and keep learning.
+Explore my work
+- Portfolio ↗ — Projects and background
+- GitHub repositories ↗ — Browse my code
+- Devpost ↗ — Hackathon projects
+<div align="center">
+  <h2>Technical toolkit</h2>
+  <p>
+    <sub><b>LANGUAGES</b></sub><br/>
+    <img height="40" src="https://skillicons.dev/icons?i=python,java,js,html,css&amp;theme=dark" alt="Python, Java, JavaScript, HTML, CSS" />
+  </p>
+  <p>
+    <sub><b>APPLICATION DEVELOPMENT</b></sub><br/>
+    <img height="40" src="https://skillicons.dev/icons?i=react,nodejs,express,flask&amp;theme=dark" alt="React, Node.js, Express, Flask" />
+  </p>
+  <p>
+    <sub><b>DATA &amp; INFRASTRUCTURE</b></sub><br/>
+    <img height="40" src="https://skillicons.dev/icons?i=mysql,mongodb,git,docker,aws&amp;theme=dark" alt="MySQL, MongoDB, Git, Docker, AWS" />
+  </p>
+</div><div align="center">
+  <b>Let’s connect</b><br/>
+  <a href="mailto:ha636@scarletmail.rutgers.edu">Email</a> ·
+  <a href="https://www.linkedin.com/in/atchakalahardhik/">LinkedIn</a>
 </div>
+
 
 

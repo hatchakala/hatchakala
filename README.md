@@ -59,39 +59,58 @@ Lately, my curiosity has been taking me toward **distributed systems, computer v
 
 
 <div align="center">
-  <img src="./header.svg" width="100%" alt="Hardhik Atchakala — Computer Science and Data Science at Rutgers University" />
-
+  <img src="./header.svg" width="100%" alt="Hardhik Atchakala — software engineering and applied AI" />
+  <br/>
   <p>
-    <a href="https://hardhik.dev/">Portfolio</a> ·
-    <a href="https://www.linkedin.com/in/atchakalahardhik/">LinkedIn</a> ·
-    <a href="mailto:ha636@scarletmail.rutgers.edu">Email</a>
+    <b>Rutgers University–New Brunswick Honors College</b><br/>
+    B.S. Computer Science &amp; B.A. Data Science · Statistics Track
+  </p>
+  <p>
+    <a href="https://hardhik.dev/"><img src="https://img.shields.io/badge/Portfolio-22D3EE?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=0D1117" alt="Portfolio" /></a>
+    <a href="https://www.linkedin.com/in/atchakalahardhik/"><img src="https://img.shields.io/badge/LinkedIn-7655D8?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn" /></a>
+    <a href="mailto:ha636@scarletmail.rutgers.edu"><img src="https://img.shields.io/badge/Email-182333?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Email" /></a>
   </p>
 </div>
 
+---
+
 ## About me
 
-I’m Hardhik, a Computer Science and Data Science student at Rutgers University–New Brunswick Honors College, pursuing a B.S. in Computer Science and a B.A. in Data Science on the Statistics track.
+I’m Hardhik, a Computer Science and Data Science student at Rutgers University. I enjoy building applications that connect thoughtful interfaces, backend services, and data.
 
-I build software across the stack and enjoy connecting interfaces, backend services, and data. My interests include computer vision, machine learning, and distributed systems.
+My current interests include **computer vision, machine learning, and distributed systems**. I’m looking for software engineering and machine learning internship opportunities where I can contribute and keep learning.
 
 ## Explore my work
 
-- [Portfolio](https://hardhik.dev/) — Explore my projects and background.
-- [GitHub repositories](https://github.com/hatchakala?tab=repositories) — Browse my code.
+- **[Portfolio ↗](https://hardhik.dev/)** — Projects and background
+- **[GitHub repositories ↗](https://github.com/hatchakala?tab=repositories)** — Browse my code
+- **[Devpost ↗](https://devpost.com/hatchakala)** — Hackathon projects
 
-## Technical skills
+---
 
-| Area | Technologies |
-| --- | --- |
-| Languages | Python, Java, JavaScript, SQL, HTML, CSS |
-| Application development | React, Node.js, Express, Flask |
-| Data | MongoDB |
-| Tools and infrastructure | Git, Docker, AWS |
+<div align="center">
+  <h2>Technical toolkit</h2>
+  <p>
+    <sub><b>LANGUAGES</b></sub><br/>
+    <img height="40" src="https://skillicons.dev/icons?i=python,java,js,html,css&amp;theme=dark" alt="Python, Java, JavaScript, HTML, CSS" />
+  </p>
+  <p>
+    <sub><b>APPLICATION DEVELOPMENT</b></sub><br/>
+    <img height="40" src="https://skillicons.dev/icons?i=react,nodejs,express,flask&amp;theme=dark" alt="React, Node.js, Express, Flask" />
+  </p>
+  <p>
+    <sub><b>DATA &amp; INFRASTRUCTURE</b></sub><br/>
+    <img height="40" src="https://skillicons.dev/icons?i=mysql,mongodb,git,docker,aws&amp;theme=dark" alt="MySQL, MongoDB, Git, Docker, AWS" />
+  </p>
+</div>
 
-## Connect
+---
 
-I’m interested in software engineering and machine learning internship opportunities. Reach me at [ha636@scarletmail.rutgers.edu](mailto:ha636@scarletmail.rutgers.edu) or connect on [LinkedIn](https://www.linkedin.com/in/atchakalahardhik/).
-
+<div align="center">
+  <b>Let’s connect</b><br/>
+  <a href="mailto:ha636@scarletmail.rutgers.edu">ha636@scarletmail.rutgers.edu</a> ·
+  <a href="https://www.linkedin.com/in/atchakalahardhik/">LinkedIn</a>
+</div>
 
 
 

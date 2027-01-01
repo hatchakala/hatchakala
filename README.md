@@ -120,11 +120,19 @@ My current interests include **computer vision, machine learning, and distribute
     <b>Rutgers University–New Brunswick Honors College</b><br/>
     B.S. Computer Science &amp; B.A. Data Science · Statistics Track
   </p>
-  <p>
-    <a href="https://hardhik.dev/"><img src="./assets/portfolio.svg" alt="Portfolio" /></a>
-    <a href="https://www.linkedin.com/in/atchakalahardhik/"><img src="./assets/linkedin.svg" alt="LinkedIn" /></a>
-    <a href="mailto:ha636@scarletmail.rutgers.edu"><img src="./assets/email.svg" alt="Email" /></a>
-  </p>
+  <p align="center">
+  <a href="https://hardhik.dev/">
+    <img src="https://img.shields.io/badge/Portfolio-106779?style=flat&amp;logo=googlechrome&amp;logoColor=white" alt="Portfolio" />
+  </a>
+  &nbsp;
+  <a href="https://www.linkedin.com/in/atchakalahardhik/">
+    <img src="https://img.shields.io/badge/LinkedIn-7655D8?style=flat&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn" />
+  </a>
+  &nbsp;
+  <a href="mailto:ha636@scarletmail.rutgers.edu">
+    <img src="https://img.shields.io/badge/Email-34445E?style=flat&amp;logo=gmail&amp;logoColor=white" alt="Email" />
+  </a>
+</p>
 </div>About me
 I’m Hardhik, a Computer Science and Data Science student at Rutgers University. I enjoy building applications that connect thoughtful interfaces, backend services, and data.
 

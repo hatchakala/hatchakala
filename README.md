@@ -108,10 +108,8 @@ My current interests include **computer vision, machine learning, and distribute
 
 <div align="center">
   <b>Let’s connect</b><br/>
-  <a href="mailto:ha636@scarletmail.rutgers.edu">ha636@scarletmail.rutgers.edu</a> ·
+  <a href="mailto:ha636@scarletmail.rutgers.edu">Email</a> ·
   <a href="https://www.linkedin.com/in/atchakalahardhik/">LinkedIn</a>
 </div>
-
-
 
 

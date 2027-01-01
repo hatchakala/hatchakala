@@ -1,56 +1,4 @@
 <!-- <div align="center">
-  <h1>Hi, I'm Hardhik Atchakala <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="30px"></h1>
-  <p>
-    Computer Science and Data Science @ Rutgers University - New Brunswick Honors College
-  </p>
-  <p><em>I am passionate about crafting elegant solutions in code, with a focus on web technologies and AI. I love building scalable applications, working with data, and exploring machine learning.</em></p>
-
-  <br/>
-
-  <p>
-    <a href="https://hardhik.dev/">
-      <img src="https://img.shields.io/badge/Portfolio-007bff?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Portfolio"/>
-    </a>
-    <a href="https://www.linkedin.com/in/atchakalahardhik/">
-      <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-    </a>
-    <a href="mailto:ha636@scarletmail.rutgers.edu">
-      <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
-    </a>
-  </p>
-</div>
-
-
-## My Skills
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java"/>
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript"/>
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5"/>
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3"/>
-  <br/><br/>
-  <img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black" alt="React"/>
-  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js"/>
-  <img src="https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white" alt="Express.js"/>
-  <img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white" alt="Flask"/>
-  <br/><br/>
-  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="SQL"/>
-  <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB"/>
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git"/>
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker"/>
-  <img src="https://img.shields.io/badge/Amazon%20AWS-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white" alt="AWS"/>
-</p>
-
-
-
-<div align="center">
-  <p> </p>
-</div> -->
-
-<!-- Paste this file into the README.md of your public GitHub profile repository. -->
-
-<div align="center">
   <a href="https://hardhik.dev/">
     <img src="./header.svg" width="100%" alt="Hey, I'm Hardhik 👋" />
   </a>
@@ -107,6 +55,44 @@ Lately, my curiosity has been taking me toward **distributed systems, computer v
     <b>Open to collaborations, projects, and exciting opportunities! Let's connect.</b><br/>
      <a href="mailto:ha636@scarletmail.rutgers.edu"></a>
   </p>
+</div> -->
+
+
+<div align="center">
+  <img src="./header.svg" width="100%" alt="Hardhik Atchakala — Computer Science and Data Science at Rutgers University" />
+
+  <p>
+    <a href="https://hardhik.dev/">Portfolio</a> ·
+    <a href="https://www.linkedin.com/in/atchakalahardhik/">LinkedIn</a> ·
+    <a href="mailto:ha636@scarletmail.rutgers.edu">Email</a>
+  </p>
 </div>
+
+## About me
+
+I’m Hardhik, a Computer Science and Data Science student at Rutgers University–New Brunswick Honors College, pursuing a B.S. in Computer Science and a B.A. in Data Science on the Statistics track.
+
+I build software across the stack and enjoy connecting interfaces, backend services, and data. My interests include computer vision, machine learning, and distributed systems.
+
+## Explore my work
+
+- [Portfolio](https://hardhik.dev/) — Explore my projects and background.
+- [GitHub repositories](https://github.com/hatchakala?tab=repositories) — Browse my code.
+
+## Technical skills
+
+| Area | Technologies |
+| --- | --- |
+| Languages | Python, Java, JavaScript, SQL, HTML, CSS |
+| Application development | React, Node.js, Express, Flask |
+| Data | MongoDB |
+| Tools and infrastructure | Git, Docker, AWS |
+
+## Connect
+
+I’m interested in software engineering and machine learning internship opportunities. Reach me at [ha636@scarletmail.rutgers.edu](mailto:ha636@scarletmail.rutgers.edu) or connect on [LinkedIn](https://www.linkedin.com/in/atchakalahardhik/).
+
+
+
 
 

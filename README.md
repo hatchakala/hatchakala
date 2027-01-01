@@ -136,7 +136,8 @@ My current interests include **computer vision, machine learning, and distribute
 </div>About me
 I’m Hardhik, a Computer Science and Data Science student at Rutgers University. I enjoy building applications that connect thoughtful interfaces, backend services, and data.
 
-My current interests include computer vision, machine learning, and distributed systems. I’m looking for software engineering and machine learning internship opportunities where I can contribute and keep learning.
+My current interests include computer vision, machine learning, and distributed systems.
+
 Explore my work
 - Portfolio ↗ — Projects and background
 - GitHub repositories ↗ — Browse my code

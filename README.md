@@ -114,7 +114,7 @@ My current interests include **computer vision, machine learning, and distribute
 
 
 <div align="center">
-  <img src="./header.svg" width="100%" alt="Welcome to my corner of GitHub — Hardhik Atchakala" />
+  <img src="./header-animated.svg" width="100%" alt="Welcome to my corner of GitHub — Hardhik Atchakala" />
   <br/>
   <p>
     <b>Rutgers University–New Brunswick Honors College</b><br/>
